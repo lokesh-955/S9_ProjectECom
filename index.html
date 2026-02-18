@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Store 🎬</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <marquee>welcome to the peace full world 🍿     </marquee>
+    <h1>
+        Movies cart 📽️
+    </h1>
+    <a href="login.html" class="login-btn">Logout</a>
+
+    <div class="cart-box" onclick="toggleCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+</header>
+
+<div class="movies">
+
+    <div class="movie-card">
+        <img src="images/pushpa2.jpg">
+        <h3>Pushpa 2</h3>
+        <p>High voltage action drama</p>
+        <p><strong>₹199</strong></p>
+        <button onclick="addToCart('Pushpa 2 - ₹199')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/kalki.jpg">
+        <h3>Kalki 2898 AD</h3>
+        <p>Epic Sci-Fi Adventure</p>
+        <p><strong>₹249</strong></p>
+        <button onclick="addToCart('Kalki 2898 AD - ₹249')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/devara.jpg">
+        <h3>Devara</h3>
+        <p>Mass action entertainer</p>
+        <p><strong>₹199</strong></p>
+        <button onclick="addToCart('Devara - ₹199')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/coolie.jpg">
+        <h3>Coolie</h3>
+        <p>Emotional drama</p>
+        <p><strong>₹149</strong></p>
+        <button onclick="addToCart('Coolie - ₹149')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/vikram.jpg">
+        <h3>Vikram</h3>
+        <p>Action Thriller</p>
+        <p><strong>₹199</strong></p>
+        <button onclick="addToCart('Vikram - ₹199')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/dhalapathi.jpg">
+        <h3>Dhalapathi</h3>
+        <p>Classic action drama</p>
+        <p><strong>₹149</strong></p>
+        <button onclick="addToCart('Dhalapathi - ₹149')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/zootopia.jpg">
+        <h3>Zootopia</h3>
+        <p>Animated family fun</p>
+        <p><strong>₹99</strong></p>
+        <button onclick="addToCart('Zootopia - ₹99')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/jailer.jpg">
+        <h3>Jailer</h3>
+        <p>Stylish action thriller</p>
+        <p><strong>₹199</strong></p>
+        <button onclick="addToCart('Jailer - ₹199')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/singham.jpg">
+        <h3>Singham</h3>
+        <p>Police action drama</p>
+        <p><strong>₹149</strong></p>
+        <button onclick="addToCart('Singham - ₹149')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/leo.jpg">
+        <h3>Leo</h3>
+        <p>Action thriller</p>
+        <p><strong>₹199</strong></p>
+        <button onclick="addToCart('Leo - ₹199')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/narappa.jpg">
+        <h3>Narappa</h3>
+        <p>Rural emotional drama</p>
+        <p><strong>₹149</strong></p>
+        <button onclick="addToCart('Narappa - ₹149')">Buy</button>
+    </div>
+
+    <div class="movie-card">
+        <img src="images/salaar.jpg">
+        <h3>Salaar</h3>
+        <p>Action , Drama</p>
+        <p><strong>₹199</strong></p>
+        <button onclick="addToCart('Vamana - ₹199')">Buy</button>
+    </div>
+
+</div>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cartPanel">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <button onclick="clearCart()">Clear Cart</button>
+</div>
+
+<!-- LINK YOUR SEPARATE JS FILE -->
+<script src="script.js.js"></script>
+
+</body>
+</html>
